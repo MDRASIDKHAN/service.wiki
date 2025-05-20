@@ -44,7 +44,6 @@ Start Playing: Enjoy the gaming experience and aim for big wins.
 Set a Budget: Determine how much you are willing to spend to ensure responsible gaming.
 
 Explore Different Games: Try various games to find which ones you enjoy the most.
-[NASAA](https://nasaa-arts.org/?utm_source=chatgpt.com)
 
 Take Advantage of Promotions: Utilize bonuses and promotions to enhance your gaming experience.
 
